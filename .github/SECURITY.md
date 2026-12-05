@@ -8,11 +8,6 @@ Thanks for taking the time to look into the security of this template.
 indexed by search engines and seen by every fork long before the upstream fix
 lands.
 
-Instead, please report privately via one of:
-
-- [GitHub Security Advisories](https://github.com/ArnasDon/wacrm/security/advisories/new)
-  (preferred — keeps the disclosure, fix, and CVE all in one place).
-- Email: `a.donauskas@hostinger.com` with `[CRM template security]` in the subject.
 
 Include, if you can:
 
@@ -21,15 +16,6 @@ Include, if you can:
 - The commit or release you're testing against.
 - Whether you'd like credit in the eventual disclosure (we default to
   crediting by the name or handle you give us, unless you prefer anonymous).
-
-## What to expect
-
-- **Acknowledgement** within 72 hours.
-- **Initial assessment** (severity, affected versions, whether a workaround
-  exists) within one week.
-- **Fix + coordinated disclosure** on a timeline proportional to severity.
-  Critical issues ship a patch as soon as one's ready; medium issues bundle
-  with the next release.
 
 ## Scope
 
